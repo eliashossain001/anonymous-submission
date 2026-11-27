@@ -1,13 +1,11 @@
 # Code-only repository: everything is ignored except the directories below.
 /*
 !/.gitignore
-!/README.md
 !/requirements.txt
 !/src/
 !/agents/
 !/configs/
 !/scripts/
-!/docs/
 !/analysis/
 /analysis/*
 !/analysis/scripts/
@@ -15,6 +13,4 @@
 __pycache__/
 *.pyc
 .env
-!/analysis/EVIDENCE_MANIFEST.md
-!/analysis/MARGIN_RULE_SPEC.md
-!/analysis/VERIFIER_POOL_CARD.md
+*.md
