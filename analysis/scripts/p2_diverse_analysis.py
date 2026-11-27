@@ -18,7 +18,7 @@ from dependence import (bootstrap_correlation, compute_error_matrix,
                         effective_size, mean_off_diagonal)
 
 set_style()
-DIVERSE_DIR = Path("/home/elias/elias_projects/before-the-gradient/analysis/outputs/diverse_pool")
+DIVERSE_DIR = Path(__file__).resolve().parents[1] / "outputs/diverse_pool"
 N_ROWS, SEED = 3000, 42
 
 # reproduce the subsample id set

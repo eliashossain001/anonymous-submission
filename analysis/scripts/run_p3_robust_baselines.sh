@@ -3,10 +3,11 @@
 # i.e. favorable to the baseline) and IPO baselines on unfiltered (raw) data.
 # Runs serially on one GPU; train then eval per config.
 set -uo pipefail
-cd /home/elias/elias_projects/before-the-gradient
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+cd "$ROOT"
 
 GPU=${GPU:-1}
-LOG=/home/elias/elias_projects/before-the-gradient/analysis/outputs/p3_progress.log
+LOG="$ROOT/analysis/outputs/p3_progress.log"
 echo "[p3] start $(date)" >> "$LOG"
 
 run_one () {
@@ -37,7 +38,7 @@ run_one () {
   echo "[p3] done $tag eta$eta $(date)" >> "$LOG"
 }
 
-# Ordered by rebuttal value: eta=20 first (headline corruption level), then eta=10,
+# Ordered by priority: eta=20 first (headline corruption level), then eta=10,
 # then eta=0. rDPO gets the TRUE eta as smoothing (oracle-informed, favors baseline).
 run_one 20 robust 0.2 rdpo
 run_one 20 ipo 0.0 ipo

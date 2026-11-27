@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Self-healing supervisor for the two rebuttal pipelines.
+# Self-healing supervisor for the two follow-up pipelines.
 # Every 2 min: if a pipeline's process is gone but its work is unfinished,
 # relaunch it (both pipelines are resume-safe). Logs to watchdog.log.
 set -u
-BASE=/home/elias/elias_projects/before-the-gradient
-ANA=$BASE/rebuttal/analysis
+BASE="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+ANA=$BASE/analysis
 VSE=$BASE
 LOG=$ANA/outputs/watchdog.log
 P2_RETRIES=0

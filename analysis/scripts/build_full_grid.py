@@ -1,5 +1,4 @@
-"""Reconstruct the complete seven-method x three-eta baseline grid for the
-Reviewer 1Uvi response.
+"""Reconstruct the complete seven-method x three-eta baseline grid.
 
 Every value is either read from a result artifact or derived from read values by
 an identity that is checked against an independently reported quantity. Nothing

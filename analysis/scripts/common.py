@@ -1,4 +1,4 @@
-"""Shared loaders + metrics for rebuttal analyses.
+"""Shared loaders + metrics for the follow-up analyses.
 
 All analyses run over the cached both-direction verifier verdicts
 (results/verifier_outputs/hh_train.precomputed.jsonl) so nothing here needs a GPU.

@@ -1,6 +1,6 @@
 """Paired example-level bootstrap for the Raw-DPO vs consensus-k3 contamination gap.
 
-Regenerates, from first principles, the interval cited in the rebuttal and recorded
+Regenerates, from first principles, the interval recorded
 in `analysis/EVIDENCE_MANIFEST.md` under
 `paired-bootstrap raw-consensus harm gap eta={10,20}`. The code that originally
 produced those numbers is not in the tree, so nothing here is inherited from it:

@@ -1,6 +1,6 @@
-# Verified Evidence Manifest (Submission 743 rebuttal)
+# Verified Evidence Manifest
 
-Every numerical value used in any rebuttal document, re-derived from repository
+Every reported numerical value, re-derived from repository
 artifacts on 2026-07-24. Base model everywhere: Qwen2.5-1.5B-Instruct (policy and
 shared-pool verifiers); LoRA r=16, beta=0.1, lr 5e-6, 1 epoch; training seed 42
 (single seed; see statistical note). Downstream eval: 500 held-out HH test pairs +

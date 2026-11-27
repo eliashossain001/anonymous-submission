@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Calibration and matched-operating-point analysis for the NeurIPS rebuttal.
+"""Calibration and matched-operating-point analysis.
 
-Reviewer 1Uvi raises two objections:
+Two questions are addressed:
 
   (i)  applying one fixed score threshold of 0.7 to heterogeneous verifier
        models is not a calibrated comparison;
   (ii) the cross-backbone ("diverse") pool may have improved coverage rather
        than verification reliability.
 
-This script answers both. It calibrates every verifier against the ground-truth
+This script addresses both. It calibrates every verifier against the ground-truth
 corruption label with disjoint fit and evaluation splits, then compares the
 shared-backbone pool, the cross-backbone pool, and the best single verifier at
 MATCHED retention and at MATCHED reliability, with paired bootstrap confidence
@@ -721,7 +721,7 @@ def main():
     figdir.mkdir(parents=True, exist_ok=True)
 
     print("=" * 78)
-    print("Calibration analysis for reviewer 1Uvi")
+    print("Calibration analysis")
     print("=" * 78)
     print("Calibration target: the binary label is whether a synthetic preference "
           "flip was injected into the pair (is_clean == False) at the given eta.")
@@ -1126,7 +1126,7 @@ def main():
 
     # ---- matched_retention.md ----
     lines = ["# Matched-retention comparison", "",
-             "This file answers the reviewer's second objection directly. Three "
+             "This file addresses the second question directly. Three "
              "admission rules are compared: the shared-backbone pool with a k of 4 "
              "consensus, the cross-backbone pool with a k of 4 consensus, and the "
              "best single verifier. For every rule the threshold and, where "

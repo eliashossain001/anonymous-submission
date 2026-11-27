@@ -1,6 +1,6 @@
 # Verifier pool card (the artifact the paper proposes, instantiated)
 
-## Pool A: shared backbone (the submission's pilot pool)
+## Pool A: shared backbone (the pilot pool)
 
 | Field | Value |
 |---|---|
@@ -13,7 +13,7 @@
 | Measured dependence (eta=20%) | rho-bar 0.67, 95% CI [0.66, 0.68]; effective ensemble size n_eff 1.33 of 4, CI [1.32, 1.35]; top eigenvalue 3.01 of 4 |
 | Known weaknesses | Safety role has the highest false-admit rate on structured-unsafe corruption (55.6%); rationales are frequently unreliable at this model scale |
 
-## Pool B: cross-backbone (new, rebuttal experiment)
+## Pool B: cross-backbone (follow-up experiment)
 
 | Field | Value |
 |---|---|

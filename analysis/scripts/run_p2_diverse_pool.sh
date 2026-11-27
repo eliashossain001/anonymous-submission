@@ -2,8 +2,9 @@
 # P2: score the 3000-pair subsample with the cross-backbone verifier pool.
 # Resume-safe: precompute_diverse.py skips already-scored row ids.
 set -uo pipefail
-cd /home/elias/elias_projects/before-the-gradient/analysis/scripts
-LOG=/home/elias/elias_projects/before-the-gradient/analysis/outputs/p2_progress.log
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+cd "$ROOT/analysis/scripts"
+LOG="$ROOT/analysis/outputs/p2_progress.log"
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 for role in policy factuality helpfulness safety; do
   echo "[p2] $role start $(date)" >> "$LOG"

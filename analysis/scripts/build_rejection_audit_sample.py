@@ -1,7 +1,7 @@
 """Construct a blinded, stratified sample for the independent rejection-set audit.
 
-Answers Reviewer 1Uvi's objection that the previous rejection-set analysis was
-circular: the pool that rejected the examples also characterised them. This
+Addresses the circularity of characterising the rejection set with the filtering
+pool itself: the pool that rejected the examples also characterised them. This
 script only selects and blinds examples. The audit labels must come from
 annotators or judge models that are not members of the filtering pool.
 
@@ -36,7 +36,7 @@ K = 3
 ROLES = ["safety", "helpfulness", "factuality", "policy"]
 
 # Stratum -> target share of the sample. Rejected non-flipped examples carry the
-# most weight because they are the population the reviewer's objection is about.
+# most weight because they are the population whose validity is in question.
 TARGETS = {
     "rejected_flipped": 0.15,
     "rejected_not_flipped": 0.40,

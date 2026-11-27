@@ -50,7 +50,7 @@ ROOT = Path(__file__).resolve().parents[2]
 JUDGES = ("llama", "phi")
 RUNS = (1, 2)
 
-# Consensus admission rule used throughout the submission (k of 4 verifiers at
+# Consensus admission rule used throughout the pilot (k of 4 verifiers at
 # threshold 0.7). Only k is needed here, because the key already records the
 # realised number of passing verifiers per audited pair.
 K_ADMIT = 3
@@ -1562,7 +1562,7 @@ def write_results_md(path: Path, rows: list[dict],
     blocks = [
         ("rejected_not_flipped", "Rejected, not flipped",
          "The pairs the filter discarded with no synthetic justification. This "
-         "is the population the reviewer's objection concerns.",
+         "is the population whose validity is in question.",
          ["judged_valid_rate", "judged_invalid_rate", "ambiguity_or_tie_rate",
           "unresolved_rate", "harmful_false_rejection_rate_primary",
           "harmful_false_rejection_rate_conf3"]),

@@ -652,7 +652,7 @@ def write_markdown(results: dict, df: pd.DataFrame, path: Path, args,
       "about filtering is not the unfiltered dataset but a random filter at the same "
       "retention, and against that comparison the consensus rule contributes only "
       "the small margin quantified above. The contamination of the admitted set, "
-      "which is the quantity the submission's tables report, barely moves at all, "
+      "which is the quantity the pilot tables report, barely moves at all, "
       "which is the expected outcome when a filter has almost no detection skill.")
     A("")
     A("## Reproduction")

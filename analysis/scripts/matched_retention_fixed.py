@@ -1066,7 +1066,7 @@ def main():
           f"and the much larger advantages implied by the earlier table were artefacts "
           f"of pairing operating points that retained different fractions of the data, "
           f"by as much as {abs(worst['gap']):.4f} in retention.")
-    md.append("## Verdict for the reviewer response")
+    md.append("## Verdict")
     md.append("")
     md.append(v1 + " " + v2)
     md.append("")
